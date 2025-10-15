@@ -1,0 +1,27 @@
+{
+  "name": "next-sse-handler",
+  "version": "0.1.0",
+  "description": "Tiny SSE handler for Next.js (Node only)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build"
+  },
+  "keywords": [
+    "nextjs",
+    "sse",
+    "sse-handler"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "nanoid": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "next": ">=12"
+  }
+}
